@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "changelog": "رفع یک مشکل حیاتی: قفل فعال‌سازی درست کار نمی‌کرد",
-  "apkUrl": "https://github.com/mohsen9939060/parvaz-releases/releases/download/v1.0.1/parvaz-1.0.1.apk"
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "changelog": "هشدار امنیتی: فعال‌سازی فقط از کانال رسمی",
+  "apkUrl": "https://github.com/mohsen9939060/parvaz-releases/releases/download/v1.0.2/parvaz-1.0.2.apk"
 }
