@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "changelog": "هشدار کلاهبرداری از صفحه‌ی اول هم نمایش داده می‌شود",
-  "apkUrl": "https://github.com/mohsen9939060/parvaz-releases/releases/download/v1.0.3/parvaz-1.0.3.apk"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "changelog": "هشدار کلاهبرداری فقط برای کاربر فعال‌نشده نمایش داده می‌شود",
+  "apkUrl": "https://github.com/mohsen9939060/parvaz-releases/releases/download/v1.0.4/parvaz-1.0.4.apk"
 }
